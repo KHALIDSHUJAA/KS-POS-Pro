@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>KS POS Pro</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      font-family: 'Cairo', sans-serif;
+      background: transparent;
+    }
+    .splash-container {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #0f111a 0%, #1a1d2d 100%);
+      color: white;
+      border-radius: 12px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+      border: 1px solid rgba(16,185,129,0.2);
+    }
+    .logo {
+      width: 120px;
+      height: 120px;
+      margin-bottom: 20px;
+      animation: pulse 2s infinite ease-in-out;
+    }
+    .title {
+      font-size: 32px;
+      font-weight: 900;
+      margin: 0;
+      background: linear-gradient(135deg, #10b981, #3b82f6);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle {
+      font-size: 14px;
+      color: rgba(255,255,255,0.5);
+      margin-top: 5px;
+    }
+    .developer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.4);
+    }
+    .progress-bar {
+      margin-top: 40px;
+      width: 60%;
+      height: 4px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      width: 0%;
+      height: 100%;
+      background: #10b981;
+      animation: load 2.5s ease-out forwards;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.05); opacity: 0.8; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    @keyframes load {
+      0% { width: 0%; }
+      50% { width: 70%; }
+      100% { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <div class="splash-container">
+    <img src="../public/icon.png" class="logo" alt="Logo" onerror="this.style.display='none'">
+    <h1 class="title">KS POS Pro</h1>
+    <div class="subtitle">نظام نقطة البيع الاحترافي - جاري التحميل...</div>
+    <div class="progress-bar">
+      <div class="progress-fill"></div>
+    </div>
+    <div class="developer">تم التطوير بواسطة Khalid - إصدار 1.0.0</div>
+  </div>
+</body>
+</html>
